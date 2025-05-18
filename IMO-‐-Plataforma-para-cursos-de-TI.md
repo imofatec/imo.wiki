@@ -1,8 +1,6 @@
-# IMO - Plataforma para cursos de TI
-> Integrantes https://github.com/orgs/imofatec/people
-
 ## Quem somos
 Este projeto está sendo desenvolvido na FATEC Diadema como parte do curso Desenvolvimento de Software Multiplataforma (DSM)
+> Integrantes https://github.com/orgs/imofatec/people
 
 ## Objetivo
 Nosso objetivo é mudar a forma como consumimos os algoritmos,
